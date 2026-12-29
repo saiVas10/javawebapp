@@ -60,6 +60,80 @@ html[data-theme="dark"] .icon-btn:hover{background:var(--brand);color:#171a20}
 html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 @media(prefers-reduced-motion:reduce){html[data-theme="dark"] *{transition:none!important}}
 
+
+/* NexusShop visual refresh — refined editorial storefront */
+:root{--brand:#247a68;--brand2:#185b4e;--paper:#f5f7f4;--line:#e3e9e4;--shadow:0 18px 50px #173d3214}
+html[data-theme="dark"]{--brand:#55b99f;--brand2:#3b9b83}
+.announcement{background:#153b34;letter-spacing:.09em;padding:11px 14px}
+.announcement b{color:#f2c77d}
+.header{height:82px}
+.brand{font-size:24px;letter-spacing:-1.2px}
+.brand i{background:linear-gradient(145deg,#2f927b,#155b4d);border-radius:11px;box-shadow:0 5px 14px #247a6833}
+nav{gap:30px}
+nav a{position:relative;transition:color .2s}
+nav a:after{content:"";position:absolute;left:0;right:100%;bottom:-8px;height:2px;background:var(--brand);transition:right .2s}
+nav a:hover:after{right:0}
+.hero{padding-top:27px}
+.hero-panel{min-height:535px;border-radius:30px;box-shadow:0 24px 65px #172d281c}
+.hero-panel:before{background:linear-gradient(90deg,#102522ed 0%,#102522b8 43%,#10252208 100%),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=88") center/cover}
+.hero h1{font-size:clamp(46px,6.2vw,76px);letter-spacing:-3.8px}
+.hero h1 span{color:#8ed2b8}
+.eyebrow{color:#f0c982}
+.btn{border-radius:12px;padding:14px 21px;box-shadow:0 7px 18px #152c2820}
+.primary{background:var(--brand)}
+.primary:hover{background:var(--brand2)}
+.benefit{padding:16px 18px}
+.benefit i{border:1px solid #e7eee9;background:#edf5f0;color:var(--brand);border-radius:13px}
+.section{padding:52px 0}
+.section h2{letter-spacing:-1.5px}
+.kicker{color:var(--brand)}
+.category{border-radius:19px;padding:22px 12px}
+.category i{background:#edf5f0;color:var(--brand);border-radius:16px}
+.category:hover{border-color:#9bcdbb;box-shadow:0 14px 35px #1a5e4d12}
+.filter{border-radius:10px;padding:9px 14px}
+.filter.active,.filter:hover{background:var(--brand);border-color:var(--brand)}
+.sort{border-radius:10px}
+.product{border-radius:20px}
+.photo{height:250px}
+.photo img{transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+.product:hover .photo img{transform:scale(1.075)}
+.tag{border-radius:7px;letter-spacing:.04em}
+.wish{box-shadow:0 3px 12px #00000012}
+.info{padding:15px}
+.name{font-size:12px;line-height:1.5}
+.price{color:var(--brand)}
+.add{border-radius:10px;background:#f0f5f1;border-color:#e3ece5;padding:11px}
+.add:hover{background:var(--brand);border-color:var(--brand)}
+.editorial-card{border-radius:23px}
+.editorial-copy h3{letter-spacing:-.8px}
+.deal{border-radius:25px;background:#e7f0e9}
+.deal-copy h2{letter-spacing:-2px}
+.deal .kicker{color:#247a68}
+.time{border:1px solid #dce7de;border-radius:10px}
+.review{border-radius:19px}
+.newsletter{border-radius:24px;background:linear-gradient(120deg,#173e35,#172c2b)}
+.newsletter .kicker{color:#8ed2b8}
+.newsletter input{border-radius:12px}
+.footer-col a{transition:transform .2s,color .2s}
+.footer-col a:hover{transform:translateX(3px);color:var(--brand)}
+.toast{border-radius:13px}
+html[data-theme="dark"] .benefit i,html[data-theme="dark"] .category i{background:#203a34;color:#79d1b5;border-color:#315147}
+html[data-theme="dark"] .add{background:#202d2a;border-color:#354942}
+html[data-theme="dark"] .deal{background:#20352e}
+html[data-theme="dark"] .deal .kicker{color:#8ed2b8}
+html[data-theme="dark"] .time{background:#2a3b34;border-color:#3b5148}
+@media(max-width:720px){
+ .header{height:68px}
+ .hero{padding-top:16px}
+ .hero-panel{min-height:460px;border-radius:23px}
+ .hero-panel:before{background:linear-gradient(90deg,#102522ed,#1025227a),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=85") center/cover}
+ .hero h1{letter-spacing:-2.6px}
+ .section{padding:37px 0}
+ .photo{height:clamp(150px,44vw,220px)}
+ .benefit{padding:10px 4px}
+}
+@media(prefers-reduced-motion:reduce){nav a:after{transition:none}}
+
 </style>
 </head>
 <body>
