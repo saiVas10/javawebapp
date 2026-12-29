@@ -134,6 +134,25 @@ html[data-theme="dark"] .time{background:#2a3b34;border-color:#3b5148}
 }
 @media(prefers-reduced-motion:reduce){nav a:after{transition:none}}
 
+
+/* Dark theme finishing touches and keyboard accessibility */
+html[data-theme="dark"] .announcement{background:#0b211d;color:#e9f3ef}
+html[data-theme="dark"] .hero-panel{box-shadow:0 24px 65px #0006}
+html[data-theme="dark"] .hero-panel:before{background:linear-gradient(90deg,#071713f2 0%,#0b211dcc 48%,#0b211d25 100%),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=88") center/cover}
+html[data-theme="dark"] .hero h1 span{color:#8edcc0}
+html[data-theme="dark"] .section-head .sub{color:#aeb8b2}
+html[data-theme="dark"] .editorial-card:after{background:linear-gradient(0deg,#050b09dc,transparent 76%)}
+html[data-theme="dark"] .newsletter{background:linear-gradient(120deg,#102c25,#111e20);border:1px solid #29483d}
+html[data-theme="dark"] .newsletter input{background:#172722;border-color:#385247}
+html[data-theme="dark"] .newsletter input:focus{border-color:#70c8aa;box-shadow:0 0 0 3px #55b99f24}
+html[data-theme="dark"] .deal-photo{background:#1a2822}
+html[data-theme="dark"] .deal-copy{color:#f2f5f2}
+html[data-theme="dark"] .deal-copy p{color:#c0ccc5}
+html[data-theme="dark"] .time{border-color:#3b5148}
+html[data-theme="dark"] .icon-btn#themeToggle{background:#203a34;border-color:#3b6557;color:#9be0c4}
+html[data-theme="dark"] .icon-btn#themeToggle:hover{background:#55b99f;color:#10231d}
+:where(a,button,input,select):focus-visible{outline:3px solid #55b99f;outline-offset:3px}
+
 </style>
 </head>
 <body>
@@ -190,7 +209,7 @@ let seconds=24*60*60;function tick(){document.getElementById("hours").textConten
 const themeToggle=document.getElementById("themeToggle");
 const savedTheme=localStorage.getItem("nexusshop-theme");
 const initialTheme=savedTheme||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
-function applyTheme(theme){document.documentElement.dataset.theme=theme;const dark=theme==="dark";themeToggle.innerHTML='<i class="fa-solid '+(dark?"fa-sun":"fa-moon")+'"></i>';themeToggle.setAttribute("aria-label",dark?"Switch to light theme":"Switch to dark theme");themeToggle.title=dark?"Switch to light theme":"Switch to dark theme";document.querySelector('meta[name="theme-color"]').content=dark?"#11151b":"#f7f6f2";}
+function applyTheme(theme){document.documentElement.dataset.theme=theme;const dark=theme==="dark";themeToggle.innerHTML='<i class="fa-solid '+(dark?"fa-sun":"fa-moon")+'"></i>';themeToggle.setAttribute("aria-label",dark?"Switch to light theme":"Switch to dark theme");themeToggle.title=dark?"Switch to light theme":"Switch to dark theme";themeToggle.setAttribute("aria-pressed",String(dark));document.querySelector('meta[name="theme-color"]').content=dark?"#11151b":"#f7f6f2";}
 applyTheme(initialTheme);
 themeToggle.addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";applyTheme(next);localStorage.setItem("nexusshop-theme",next);});
 document.getElementById("year").textContent=new Date().getFullYear();renderCategories();renderProducts();
